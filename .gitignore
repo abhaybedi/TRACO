@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+runs/
+.DS_Store
+datasets/
+datasets2/
+training_data.zip
+training_data/
