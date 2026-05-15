@@ -4,9 +4,9 @@ import cv2
 import pandas as pd
 from ultralytics import YOLO
 
-MODEL_PATH = "runs/hexbug/yolov8m_1280/weights/best.pt"
+MODEL_PATH = "trained-models/train-4/weights/best.pt"
 TRACKER_CFG = "botsort_custom.yaml"
-INPUT_FOLDER = "test_videos"      # Folder with challenge .mp4 files
+INPUT_FOLDER = "test_after_train"      # Folder with challenge .mp4 files
 OUTPUT_FOLDER = "predictions"
 CONF_THRESH = 0.25
 IOU_THRESH = 0.5
