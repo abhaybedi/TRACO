@@ -1,6 +1,9 @@
-path: ../datasets/hexbug # adjust to absolute path if needed
+path: datasets/hexbug
 train: images/train
 val: images/val
 
 names:
   0: hexbug
+
+# Single class detection
+nc: 1
